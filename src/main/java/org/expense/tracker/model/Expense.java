@@ -21,7 +21,7 @@ public class Expense{
     }
 
     // getters
-    public int getID(){
+    public int getId(){
         return this.id;
     }
 
@@ -43,7 +43,7 @@ public class Expense{
 
 
     // Setters
-    public void setID(int id){
+    public void setId(int id){
         this.id = id;
     }
 
@@ -68,8 +68,8 @@ public class Expense{
         return "{Expense:" +
                 "id: " + id +
                 ", date: " + date +
-                ", category: " + category + '\'' +
-                ", description: " + description + '\'' +
+                ", category: " + category +
+                ", description: " + description +
                 ", amount: " + amount +
                 "}";
     }
